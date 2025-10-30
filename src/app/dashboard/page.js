@@ -116,7 +116,13 @@ export default function Dashboard() {
   const [activeTab, setActiveTab] = useState("survey");
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-purple-50 to-pink-50 py-8 px-4">
+    <div
+      className="min-h-screen text-black py-8 px-4"
+      style={{
+        background:
+          "linear-gradient(to bottom right, #eef2ff, #faf5ff, #fce7f3)",
+      }}
+    >
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="bg-white rounded-3xl shadow-lg p-6 mb-8 border-4 border-indigo-200">
@@ -131,7 +137,10 @@ export default function Dashboard() {
             </div>
             <Link
               href="/"
-              className="bg-gradient-to-r from-indigo-500 to-purple-500 text-white font-bold py-3 px-6 rounded-full hover:shadow-lg transition-all"
+              className="text-white font-bold py-3 px-6 rounded-full hover:shadow-lg transition-all"
+              style={{
+                background: "linear-gradient(to right, #6366f1, #a855f7)",
+              }}
             >
               กลับหน้าแรก
             </Link>
@@ -144,9 +153,14 @@ export default function Dashboard() {
             onClick={() => setActiveTab("survey")}
             className={`flex-1 py-3 px-6 rounded-2xl font-bold transition-all ${
               activeTab === "survey"
-                ? "bg-gradient-to-r from-indigo-500 to-purple-500 text-white shadow-lg"
+                ? "text-white shadow-lg"
                 : "text-gray-600 hover:bg-gray-100"
             }`}
+            style={
+              activeTab === "survey"
+                ? { background: "linear-gradient(to right, #6366f1, #a855f7)" }
+                : {}
+            }
           >
             📝 ข้อมูลแบบสอบถาม
           </button>
@@ -154,9 +168,14 @@ export default function Dashboard() {
             onClick={() => setActiveTab("social")}
             className={`flex-1 py-3 px-6 rounded-2xl font-bold transition-all ${
               activeTab === "social"
-                ? "bg-gradient-to-r from-indigo-500 to-purple-500 text-white shadow-lg"
+                ? "text-white shadow-lg"
                 : "text-gray-600 hover:bg-gray-100"
             }`}
+            style={
+              activeTab === "social"
+                ? { background: "linear-gradient(to right, #6366f1, #a855f7)" }
+                : {}
+            }
           >
             📱 ข้อมูลโซเชียลมีเดีย
           </button>
@@ -177,16 +196,8 @@ export default function Dashboard() {
 
               <div className="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-purple-500">
                 <div className="text-3xl mb-2">🎯</div>
-                <div className="text-gray-600 text-sm">อายุ 19–26</div>
-                <div className="text-3xl font-bold text-purple-600">
-                  {Math.round(
-                    ((surveyData.demographics.age["19–22"] +
-                      surveyData.demographics.age["23–26"]) /
-                      surveyData.totalResponses) *
-                      100
-                  )}
-                  %
-                </div>
+                <div className="text-gray-600 text-sm">อายุกลุ่มเป้าหมาย</div>
+                <div className="text-3xl font-bold text-purple-600">19–26</div>
               </div>
 
               <div className="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-pink-500">
@@ -330,7 +341,12 @@ export default function Dashboard() {
             </div>
 
             {/* Insights */}
-            <div className="bg-gradient-to-r from-indigo-500 to-purple-500 rounded-3xl shadow-lg p-8 text-white">
+            <div
+              className="rounded-3xl shadow-lg p-8 text-white"
+              style={{
+                background: "linear-gradient(to right, #6366f1, #a855f7)",
+              }}
+            >
               <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
                 <span>💡</span>
                 <span>ข้อสรุปและคำแนะนำ</span>
@@ -569,7 +585,11 @@ export default function Dashboard() {
                 {socialMediaData.abTest.map((creative, index) => (
                   <div
                     key={index}
-                    className="bg-gradient-to-br from-pink-50 to-purple-50 rounded-2xl p-6"
+                    className="rounded-2xl p-6"
+                    style={{
+                      background:
+                        "linear-gradient(to bottom right, #fdf2f8, #faf5ff)",
+                    }}
                   >
                     <div className="flex items-center gap-2 mb-4">
                       <span className="text-3xl">
@@ -606,7 +626,12 @@ export default function Dashboard() {
             </div>
 
             {/* Social Media Insights */}
-            <div className="bg-gradient-to-r from-pink-500 to-purple-500 rounded-3xl shadow-lg p-8 text-white">
+            <div
+              className="rounded-3xl shadow-lg p-8 text-white"
+              style={{
+                background: "linear-gradient(to right, #ec4899, #a855f7)",
+              }}
+            >
               <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
                 <span>💡</span>
                 <span>ข้อสรุปจากโซเชียลมีเดีย</span>

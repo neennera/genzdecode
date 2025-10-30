@@ -33,7 +33,13 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-purple-50 via-pink-50 to-blue-50 py-12 px-4">
+    <div
+      className="min-h-screen py-12 px-4"
+      style={{
+        background:
+          "linear-gradient(to bottom right, #faf5ff, #fce7f3, #dbeafe)",
+      }}
+    >
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="text-center mb-12">
@@ -368,7 +374,10 @@ export default function Home() {
           <div className="text-center">
             <button
               type="submit"
-              className="bg-gradient-to-r from-purple-500 to-pink-500 text-white text-xl font-bold py-4 px-12 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200"
+              className="text-white text-xl font-bold py-4 px-12 rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200"
+              style={{
+                background: "linear-gradient(to right, #a855f7, #ec4899)",
+              }}
             >
               ส่งคำตอบและดูผลลัพธ์ 🎯
             </button>
