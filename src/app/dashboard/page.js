@@ -34,11 +34,11 @@ const surveyData = {
     { name: "กลุ่ม/ชุมชนออนไลน์", percent: 25 },
   ],
   movieRatings: [
-    { name: "หนัง A", score: 3.8, color: "bg-green-500" },
-    { name: "หนัง C", score: 3.2, color: "bg-blue-500" },
-    { name: "หนัง B", score: 2.9, color: "bg-yellow-500" },
-    { name: "หนัง D", score: 2.5, color: "bg-orange-500" },
-    { name: "หนัง E", score: 1.9, color: "bg-red-500" },
+    { name: "ไททานิก", score: 3.8, color: "bg-green-500" },
+    { name: "แม่นาค", score: 3.2, color: "bg-blue-500" },
+    { name: "รักแห่งสยาม", score: 2.9, color: "bg-yellow-500" },
+    { name: "คมแฝก", score: 2.5, color: "bg-orange-500" },
+    { name: "โหมโรง", score: 1.9, color: "bg-red-500" },
   ],
   watchingFrequency: {
     ทุกสัปดาห์: 18,
@@ -58,7 +58,7 @@ const surveyData = {
 const socialMediaData = {
   campaigns: [
     {
-      name: "โปรแกรมฉายหนังอมตะ — หนัง A คืนพิเศษ + Q&A",
+      name: "โปรแกรมฉายหนังอมตะ — ไททานิก คืนพิเศษ + Q&A",
       reach: 48500,
       impressions: 72100,
       clicks: 2850,
@@ -200,7 +200,7 @@ export default function Dashboard() {
               <div className="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-green-500">
                 <div className="text-3xl mb-2">⭐</div>
                 <div className="text-gray-600 text-sm">หนังยอดนิยม</div>
-                <div className="text-3xl font-bold text-green-600">หนัง A</div>
+                <div className="text-3xl font-bold text-green-600">ไททานิก</div>
               </div>
             </div>
 
@@ -338,7 +338,7 @@ export default function Dashboard() {
               <div className="space-y-4 text-white/90">
                 <div className="bg-white/10 rounded-2xl p-4 backdrop-blur">
                   <p className="font-semibold mb-2">
-                    ✅ หนัง A - คะแนนสูงสุด (3.8)
+                    ✅ ไททานิก - คะแนนสูงสุด (3.8)
                   </p>
                   <p>
                     แนะนำเพิ่มรอบและทำโปรโมชั่น targeted ให้กลุ่ม 19–22
@@ -347,7 +347,7 @@ export default function Dashboard() {
                 </div>
                 <div className="bg-white/10 rounded-2xl p-4 backdrop-blur">
                   <p className="font-semibold mb-2">
-                    ⚠️ หนัง E - สนใจต่ำที่สุด (1.9)
+                    ⚠️ โหมโรง - สนใจต่ำที่สุด (1.9)
                   </p>
                   <p>
                     เนื้อหาไม่เกี่ยวข้องกับ Gen Z → ควรมีกิจกรรมเสริม เช่น Q&A

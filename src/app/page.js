@@ -187,7 +187,7 @@ export default function Home() {
             {/* Question 5: Priorities */}
             <div className="mb-6">
               <label className="block text-lg font-semibold text-gray-700 mb-3">
-                5. เวลาจะเลือกไปดู "หนังอมตะ" คุณให้ความสำคัญกับอะไร? (จัดลำดับ
+                5. เวลาจะเลือกไปดู หนังอมตะ คุณให้ความสำคัญกับอะไร? (จัดลำดับ
                 1–4)
               </label>
               <div className="space-y-3">
@@ -209,7 +209,7 @@ export default function Home() {
                           },
                         })
                       }
-                      className="w-20 p-2 border-2 border-gray-300 rounded-lg"
+                      className="w-20 p-2 border-2 border-gray-300 text-black rounded-lg"
                     >
                       <option value="">-</option>
                       <option value="1">1</option>
@@ -319,11 +319,11 @@ export default function Home() {
               </label>
               <div className="space-y-4">
                 {[
-                  { key: "a", name: "หนัง A" },
-                  { key: "b", name: "หนัง B" },
-                  { key: "c", name: "หนัง C" },
-                  { key: "d", name: "หนัง D" },
-                  { key: "e", name: "หนัง E" },
+                  { key: "a", name: "ไททานิก" },
+                  { key: "b", name: "รักแห่งสยาม" },
+                  { key: "c", name: "แม่นาค" },
+                  { key: "d", name: "คมแฝก" },
+                  { key: "e", name: "โหมโรง" },
                 ].map((movie) => (
                   <div key={movie.key}>
                     <div className="flex justify-between mb-2">
